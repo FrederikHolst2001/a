@@ -1,0 +1,7 @@
+symbols:
+  - XAUUSD
+  - EURUSD
+  - BTCUSD
+strategy_population: 10
+deployment_threshold: 0.55
+base_lot: 0.01
